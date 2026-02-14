@@ -1,0 +1,249 @@
+{
+  "heading": "SE6ANGLE RELATIONSHIPS",
+  "topics": [
+    {
+      "heading": "ANGLE RELATIONSHIPS",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which of the following statements is correct?"],
+    "options": [
+      { "text": "2 and 3 have same measure" },
+      { "text": "3 and 6 are supplementary" },
+      { "text": "5 and 7 have same measure" },
+      { "text": "7 and 2 are supplementary" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the following sets of pairs have only corresponding angles?"],
+    "options": [
+      { "text": "1 and 5, 3 and 7, 2 and 6" },
+      { "text": "3 and 7, 5 and 6, 7 and 8" },
+      { "text": "4 and 5, 1 and 8, 2 and 3" },
+      { "text": "2 and 6, 1 and 4, 3 and 7" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["The pairs 3 and 5, 1 and 7 are examples of:"],
+    "options": [
+      { "text": "Corresponding angles" },
+      { "text": "Alternate angles" },
+      { "text": "Co-interior angles" },
+      { "text": "None of these" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which of the following sets of pairs have only corresponding angles?"],
+    "options": [
+      { "text": "1 and 5, 3 and 7, 2 and 6" },
+      { "text": "4 and 5, 1 and 8, 2 and 3" },
+      { "text": "2 and 6, 1 and 4, 3 and 7" },
+      { "text": "All of these" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which of the following set of pairs is an example of co-exterior angles?"],
+    "options": [
+      { "text": "c and f, c and e" },
+      { "text": "e and d, h and b" },
+      { "text": "a and g, b and h" },
+      { "text": "All of these" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["In the given figure, ∠APO = 42° and ∠CQO = 38°. Find the value of ∠POQ."],
+    "options": [
+      { "text": "40°" },
+      { "text": "80°" },
+      { "text": "100°" },
+      { "text": "120°" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["Using the angle relationships, find the measure of z."],
+    "options": [
+      { "text": "64°" },
+      { "text": "65°" },
+      { "text": "66°" },
+      { "text": "67°" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["If one angle of the co-exterior pair is shaded in the given figure, find the other?"],
+    "options": [
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["Find the measure of c and d in the given figure."],
+    "options": [
+      { "text": "115°, 115°" },
+      { "text": "135°, 115°" },
+      { "text": "115°, 110°" },
+      { "text": "105°, 115°" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["The values of c, d and e are:"],
+    "options": [
+      { "text": "50°, 100° and 60°" },
+      { "text": "60°, 120° and 50°" },
+      { "text": "60°, 120° and 60°" },
+      { "text": "50°, 120° and 60°" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["When a transversal cuts two parallel lines, which pair of angles are always supplementary?"],
+    "options": [
+      { "text": "Corresponding angles" },
+      { "text": "Alternate interior angles" },
+      { "text": "Co-interior (same-side interior) angles" },
+      { "text": "Vertical angles" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["If y = 124°, what is x?"],
+    "options": [
+      { "text": "60°" },
+      { "text": "62°" },
+      { "text": "64°" },
+      { "text": "71°" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["If a transversal intersects two parallel lines, and one of the alternate exterior angles measures 100°, what is the measure of its corresponding angle?"],
+    "options": [
+      { "text": "65°" },
+      { "text": "100°" },
+      { "text": "120°" },
+      { "text": "180°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["A transversal intersects two parallel lines such that one of the angles in the co-interior pair measures x° and the other measures 2x°. What is the value of x?"],
+    "options": [
+      { "text": "60°" },
+      { "text": "70°" },
+      { "text": "90°" },
+      { "text": "120°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["If x = 59°, what is y?"],
+    "options": [
+      { "text": "110°" },
+      { "text": "120°" },
+      { "text": "100°" },
+      { "text": "118°" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/21.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["Determine the value of 3x."],
+    "options": [
+      { "text": "20°" },
+      { "text": "40°" },
+      { "text": "60°" },
+      { "text": "80°" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/22.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["What is the value of 1 and 2?"],
+    "options": [
+      { "text": "120°, 60°" },
+      { "text": "130°, 50°" },
+      { "text": "120°, 55°" },
+      { "text": "110°, 40°" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/23.png"
+  },
+  {
+    "questionNo": 18,
+    "question": ["Two parallel lines are cut by a transversal. If the measure of one angle is 2x+10° and its vertically opposite angle is 3x−20°, what is the value of x?"],
+    "options": [
+      { "text": "10°" },
+      { "text": "30°" },
+      { "text": "40°" },
+      { "text": "50°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Determine the value of z."],
+    "options": [
+      { "text": "20°" },
+      { "text": "40°" },
+      { "text": "60°" },
+      { "text": "80°" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/24.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["If the sum of co-interior angles formed at the intersection of the transversal with two parallel lines is 4a+60°, find the value of a."],
+    "options": [
+      { "text": "20°" },
+      { "text": "30°" },
+      { "text": "50°" },
+      { "text": "80°" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+
+    }
+  ]
+}
